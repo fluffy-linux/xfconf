@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 #
 # Copyright (c) 2004 The GLib Development Team.
 # Copyright (c) 2005 Benedikt Meurer <benny@xfce.org>.

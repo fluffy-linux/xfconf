@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 # Copyright (C) 2020  Ali Abdallah <ali.abdallah@suse.com>
 #
 # This program is free software; you can redistribute it and/or
